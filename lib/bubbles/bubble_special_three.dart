@@ -121,7 +121,7 @@ class BubbleSpecialThree extends StatelessWidget {
     return Align(
       alignment: isSender ? Alignment.topRight : Alignment.topLeft,
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+        padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 2),
         child: CustomPaint(
           painter: _SpecialChatBubbleThree(
               color: color,
@@ -133,7 +133,7 @@ class BubbleSpecialThree extends StatelessWidget {
                   maxWidth: MediaQuery.of(context).size.width * .7,
                 ),
             margin: isSender
-                ? const EdgeInsets.fromLTRB(7, 7, 30, 7)
+                ? const EdgeInsets.fromLTRB(7, 7, 17, 7)
                 : const EdgeInsets.fromLTRB(17, 7, 7, 7),
             child: Column(
               mainAxisSize: MainAxisSize.min,
