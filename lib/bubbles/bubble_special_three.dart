@@ -133,8 +133,8 @@ class BubbleSpecialThree extends StatelessWidget {
                   maxWidth: MediaQuery.of(context).size.width * .7,
                 ),
             margin: isSender
-                ? const EdgeInsets.fromLTRB(7, 7, 14, 7)
-                : const EdgeInsets.fromLTRB(17, 7, 7, 7),
+                ? const EdgeInsets.fromLTRB(7, 7, 7, 7)
+                : const EdgeInsets.fromLTRB(7, 7, 7, 7),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
